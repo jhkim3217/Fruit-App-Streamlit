@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+# PyPI를 보조 인덱스로
+--extra-index-url https://pypi.org/simple
+
+torch==2.7.1+cpu
+torchvision==0.22.1+cpu
+streamlit==1.45.1
+Pillow==11.3.0
